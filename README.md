@@ -1,0 +1,2 @@
+# netxjs-dashboard
+nextjs setup
